@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sandeep | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        :root {
+             --navy: #00071A;
+             --steel: #1E4976;
+             --mid:  #255888;
+             --accent:  #3A9BD5;
+             --divider: #173A5E;
+             --white: #FFFFFF;
+             --soft: rgba(255,255,255,0.75);
+        }
+         html { scroll-behavior: smooth; }
+
+         body {
+            background: var(--steel);
+            color: var(--white);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+
+         }
+
+         /* ── NAV ── */
+         nav {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1.1rem 2.5rem;
+            background: rgba(0, 7, 26, 0.85);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(58, 155, 213, 0.15);
+         }
+         .nav-logo {
+            font-family: 'Space Grotesk' sans-serif;
+            font-weight: 700; font-size: 1.15rem; letter-spacing: 0.04em;
+            color: var(--accent);
+         }
+         .nav-links {display: flex; gap: 2rem; list-style: none; }
+         .nav-links a {
+            color: var(--soft); text-decoration: none; font-size: 0.85rem;
+            letter-spacing: 0.08em; text-transform: uppercase;
+            transition: color 0.2s;
+         }
+         .nav-links a:hover { color: var(--accent); }
+
+         /* ── HERO ── */
+         #hero {
+            min-height: 100vh;
+            background: var(--navy);
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            text-align: center;
+            padding: 6rem 2rem 5rem;
+            position: relative;
+         }
+         .hero-heading {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(3rem, 9vw, 6rem);
+            color: var(--accent);
+            letter-spacing: -0.01em;
+         }
+         .hero-sub {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: clamp(1rem, 2.5vw, 1.35rem);
+            font-weight: 600; letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--white); margin-top: 0.6rem;
+         }
+         .hero-body {
+            font-size: 1rem; color: var(--soft); margin-top: 0.8rem;
+            font-weight: 300; letter-spacing: 0.02em;
+         }
+         .hero-cta {
+            display: inline-flex; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap;
+            justify-content: center;
+         }
+         .btn {
+            padding: 0.75rem 2rem; border-radius: 3px;
+            font-family: 'Space Grotesk', sans-serif; font-weight: 600;
+            font-size: 0.85rem; letter-spacing: 0.1em; text-transform: uppercase;
+            cursor: pointer; text-decoration: none;transition: all 0.25s;
+         }
+         .btn-primary  {
+            background: var(--accent); color: var(--navy);
+            border: 2px solid var(--accent);
+         }
+         .btn-primary:hover { background: transparent; color: var(--accent); }
+         .btn-outline {
+            background: transparent; color: var(--white);
+            border: 2px solid rgba(255,255,255,0.35);
+         }
+         .btn-outline :hover { border-color: var(--accent); color: var(--accent); }
+
+         #hero::after {
+            content: '';
+            position: absolute; bottom: -1px; left: 0; right: 0;
+            height: 60px;
+            background: var(--steel);
+            clip-path: ellipse(55% 100% at 50% 100%);
+         }
+
+         .strip {
+            background: var(--divider);
+            height: 48px;
+            position: relative;
+         }
+         .strip::after {
+            content: '';
+            position: absolute; bottom: 0; left: 0;
+            width: 62%; height: 100%;
+            background: var(--mid);
+            clip-path: polygon(0 0, 100% 0, calc(100% - 60px) 100%, 0 100%);
+         }
+         .section-card {
+            background: var(--mid);
+            position: relative;
+            padding: 4.5rem 2.5rem 4.5rem;
+            overflow: hidden;
+         }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-logo">S.DEV</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!--HERO-->
+    <section id="hero">
+        <p class="hero-eyebrow">B.TECH CSE(CYBER SECURITY) · BIT SINDRI · DHANBAD</p>
+        <h1 class="hero-heading">Sandeep</h1>
+        <p class="hero-sub">Full-Stack Developer, Cyber Security</p>
+        <p class="hero-body">Building elegant web experiences from backend logic to pixel-perfect UI.</p>
+        <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Viwe Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+        </div>
+    </section>
+
+    <div class="strip"></div>
+
+
+    <section id="about" class=" section-card">
+        <div class="section-inner reveal">
+            <span class="section-label">Who I Am</span>
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div>
+                    <p class="section-body">
+                        I'm a second-year B.Tech Computer Science student at Mallareddy College of Engineering &amp; Technology, affiliated with JNTUH. I build full-stack applications that are fast, functional, and thoughtfully designed — from Flask backends to interactive front-ends.
+                    </p>
+                    <p class="section-body" style="margin-top: 1rem;">
+                         I enjoy turning real problems into clean technical solutions — whether that's a streaming platform, a data structures deep-dive, or a Python automation tool.
+                    </p>
+                    <div class="about-stat-row">
+                        <div class="stat"><div class="stat-num">2+</div><div class="stat-lable">Years Coding</div></div>
+                        <div class="stat"><div class="stat-num">10+</div><div class="stat-lable">Projects Built</div></div>
+                        <div class="stat"><div class="stat-num">5+</div><div class="stat-lable">Tech Stacks</div></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="about-tags">
+                        <span class="tag">Python</span><span class="tag">Flask</span>
+                        <span class="tag">JavaScript</span><span class="tag">HTML/CSS</span>
+                        <span class="tag">Data structures</span><span class="tag">MySQL</span>
+                        <span class="tag">Git</span><span class="tag">REST APIs</span>
+                        <span class="tag">Full-Stack Dev</span><span class="tag">Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="strip"></div>
+
+    <section id="Skills" class="section-card">
+        <div class="section-inner reveal">
+            <span class="section-label">What I Use</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">🐍</div>
+                    <div class="skill-name">Python</div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" style="width:88%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚗️</div>
+                    <div class="skill-name">Flask</div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" style="width:82%"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🌐</div>
+                    <div class="skill-name">HTML / CSS</div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">⚡</div>
+                    <div class="skill-name">JavaScript</div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 78%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🗄️</div>
+                    <div class="skill-name">MySQL / SQL</div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 74%;"></div></div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">🧩</div>
+                    <div class="skill-name">Data Structures</div>
+                    <div class="skill-bar-track"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="strip"></div>
+
+    <!-- PROIJECT -->
+    <section id="projects" class="section-card">
+    <div class="section-inner reveal">
+      <span class="section-label">What I've Built</span>
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-type">Full-Stack · Web App</div>
+          <div class="project-name">StreamVault</div>
+          <p class="project-desc">A Netflix-style streaming platform with genre filtering, watchlist management, search, and a mock movie/TV database — built end-to-end.</p>
+          <div class="project-stack">
+            <span class="stack-pill">Flask</span>
+            <span class="stack-pill">Python</span>
+            <span class="stack-pill">JavaScript</span>
+            <span class="stack-pill">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-type">Tool · Automation</div>
+          <div class="project-name">Profile Card Generator</div>
+          <p class="project-desc">A Python tool that generates a professional HTML/CSS profile card with embedded photo — useful for quick personal branding assets.</p>
+          <div class="project-stack">
+            <span class="stack-pill">Python</span>
+            <span class="stack-pill">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-type">Academic · Data Structures</div>
+          <div class="project-name">DSA in Python</div>
+          <p class="project-desc">Implementations and notes covering OOP, linked lists, stacks, queues, trees, graphs, and sorting algorithms — part of the R20A0503 curriculum.</p>
+          <div class="project-stack">
+            <span class="stack-pill">Python</span>
+            <span class="stack-pill">Algorithms</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-type">System · Utilities</div>
+          <div class="project-name">Filesystem Toolkit</div>
+          <p class="project-desc">A set of command-line and PowerShell scripts to diagnose and fix Windows/USB filesystem issues, automate disk repairs, and manage file operations.</p>
+          <div class="project-stack">
+            <span class="stack-pill">PowerShell</span>
+            <span class="stack-pill">CMD</span>
+            <span class="stack-pill">Windows</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip"></div>
+
+  <section id="Contact" class="section-card">
+    <div class="section-inner reveal">
+        <span class="section-label">Let's Connect</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="Contact-flex">
+            <div class="contact-info">
+                <div class="contact-row"><span>📍</span><span>Jamshedpur, India</span></div>
+                <div class="contact-row"><span>🎓</span><span>B.Tech CSE(Cyber-Security) II Year</span></div>
+                <div class="contact-row"><span>📧</span><span>sandeeptudu126@gmail.com</span></div>
+                <div class="contact-row"><span>💼</span><span>github.com/sandeep</span></div>
+                <p style="margin-top: 1.5rem;font-size:0.85rem;color: var(--soft);line-height: 1.7;">
+                    Open to internships, collaborations, and interesting projects. Drop a message and I'll get back to you.
+                </p>
+            </div>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea placeholder="What's on your mind?"></textarea>
+            </div>
+            <button class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+        </div>
+    </div>
+  </section>
+
+
+</body>
+</html>
